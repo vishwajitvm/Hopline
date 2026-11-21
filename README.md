@@ -465,7 +465,7 @@ Issues and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.
 
 ## 📄 License
 
-[MIT](LICENSE) © 2026 [vishwajitvm](https://github.com/vishwajitvm) · vishwajitmall50@gmail.com
+[MIT](LICENSE) © 2026 [ vishwajitvm ](https://github.com/vishwajitvm) · vishwajitmall50@gmail.com
 
 <div align="center">
 
